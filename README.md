@@ -4,12 +4,31 @@
 
 让禁卫、暴君和普通大自爆成为你的史蒂夫。驯化后，它们会跟随你，用各自的攻击技能对付虫群，并通过信息素吸引附近敌人。保留原版操虫大师的驯化方式。
 
-## 安装位置与方法（Steam / Windows · MINT）
+## 安装（Steam / Windows · MINT）
 
-1. 下载 [v0.6.4 大自爆测试版](releases/BeastMaster_Praetorian_v0.6.4_Bulk_P.pak)。打开文件页后点击 **Download raw file**。只需这一个 PAK。
-2. 把下载的文件放在固定的本地文件夹，例如 `E:\DRG-Mods\Heavy-Swarm\`。目录可自选，安装后保留这个文件。
-3. 打开 MINT，确认 **DRG Pak** 指向游戏原文件 `<深岩银河安装目录>\FSD\Content\Paks\FSD-WindowsNoEditor.pak`。找不到安装目录时，在 Steam 库右键游戏，选择「管理 → 浏览本地文件」。不要覆盖原文件。
-4. 移除旧版 BeastMaster，将下载的 .pak 拖进 MINT，勾选并点击 **Install Mods**，再启动游戏。不要同时加载多个版本或手动重复放入 Paks。
+### 1. 只下载这一个文件
+
+打开仓库根目录下的 [releases/BeastMaster_Praetorian_v0.6.4_Bulk_P.pak](releases/BeastMaster_Praetorian_v0.6.4_Bulk_P.pak)，点击 **Download raw file**（下载原始文件）。无需解压，也不用下载整个仓库、assets 或 .bundle 文件。
+
+### 2. 放到哪里
+
+在 Steam 库中右键《深岩银河》→ **管理 → 浏览本地文件**。打开的文件夹就是游戏根目录，下文的 `.\` 均从这里算起。
+
+在游戏根目录新建 `LocalMods`，再在里面新建 `Heavy-Swarm`。将刚下载的文件放进去。完整的相对路径如下：
+
+~~~text
+.\LocalMods\Heavy-Swarm\BeastMaster_Praetorian_v0.6.4_Bulk_P.pak
+~~~
+
+这是建议的存放位置，方便以后更新。MINT 允许自选本地目录。**只复制文件不会启用模组**，还需要完成下一步。
+
+### 3. 用 MINT 安装
+
+1. 关闭游戏，打开 MINT。在 **DRG Pak** 中选择游戏自带的 `.\FSD\Content\Paks\FSD-WindowsNoEditor.pak`。不要用下载的文件覆盖它。
+2. 如果已安装旧版，先从 MINT 的当前配置中移除旧版。将 `.\LocalMods\Heavy-Swarm\` 里的模组文件拖入 MINT，勾选后点击 **Install Mods**。
+3. 安装完成后启动游戏。保留本地模组文件，不要再往 `.\FSD\Content\Paks\` 里手动复制一份。
+
+**联机建议**：主机和客机都安装同一版本。实测未安装的客机能加入并看到已驯化的异虫战斗，但无法与其交互，主机也遇到过无法驯化新增异虫的情况。
 
 ## 如何驯化
 
