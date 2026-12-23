@@ -1,64 +1,71 @@
 # 操虫大师·重装虫群 | Beast Master: Heavy Swarm
 
-《深岩银河》操虫大师扩展 · v0.6.4 测试版
+《深岩银河》操虫大师扩展 · **v0.6.10 LobberDOT 测试版**
 
-让禁卫、暴君和普通大自爆成为你的史蒂夫。驯化后，它们会跟随你，用各自的攻击技能对付虫群，并通过信息素吸引附近敌人。保留原版操虫大师的驯化方式。
+[**下载 BeastMaster_v0.6.10_LobberDOT_P.pak**](https://github.com/gthlsy/DRG-BeastMaster-Heavy-Swarm/raw/main/releases/BeastMaster_v0.6.10_LobberDOT_P.pak) · [安装步骤](#安装) · [更新记录](#更新记录)
 
-## 安装（Steam / Windows · MINT）
+在原版可驯化目标之外，新增 **10 种异虫**。想让史蒂夫帮你吸引虫群，可以选禁卫、暴君或大自爆。想要远程支援，可以选吐丝、吐酸、速射或脓毒异虫。
 
-### 1. 只下载这一个文件
+**从 v0.6.4 升级？** 这次可以多驯化 5 种异虫，包括吐丝异虫、吐酸异虫、黄金大自爆、速射异虫和脓毒异虫。技能冷却结束后，即使上一只史蒂夫还活着，也能直接换宠。
 
-打开仓库根目录下的 [releases/BeastMaster_Praetorian_v0.6.4_Bulk_P.pak](releases/BeastMaster_Praetorian_v0.6.4_Bulk_P.pak)，点击 **Download raw file**（下载原始文件）。无需解压，也不用下载整个仓库、assets 或 .bundle 文件。
+## 安装
 
-### 2. 放到哪里
+适用于 Steam / Windows，使用 MINT 安装。
 
-在 Steam 库中右键《深岩银河》→ **管理 → 浏览本地文件**。打开的文件夹就是游戏根目录，下文的 `.\` 均从这里算起。
+1. **只下载一个 PAK。** 点击上方下载链接，或打开 [releases/BeastMaster_v0.6.10_LobberDOT_P.pak](releases/BeastMaster_v0.6.10_LobberDOT_P.pak)，选择 **Download raw file**。无需解压，也不用下载整个仓库。
+2. **存放文件。** 在 Steam 库右键《深岩银河》，选择「管理 → 浏览本地文件」。以打开的游戏根目录为起点，新建 `LocalMods\Heavy-Swarm` 文件夹。建议将下载的文件放到这里：
 
-在游戏根目录新建 `LocalMods`，再在里面新建 `Heavy-Swarm`。将刚下载的文件放进去。完整的相对路径如下：
+   ```text
+   .\LocalMods\Heavy-Swarm\BeastMaster_v0.6.10_LobberDOT_P.pak
+   ```
 
-~~~text
-.\LocalMods\Heavy-Swarm\BeastMaster_Praetorian_v0.6.4_Bulk_P.pak
-~~~
+3. **指定游戏原包。** 关闭游戏，打开 MINT，在 **DRG Pak** 中选择 `.\FSD\Content\Paks\FSD-WindowsNoEditor.pak`。请勿用模组覆盖这个文件。
+4. **启用模组。** 先从 MINT 当前配置中移除旧版，再把第 2 步的 PAK 拖入 MINT，勾选并点击 **Install Mods**。安装后保留本地文件，无需再复制到 `.\FSD\Content\Paks\`。同一时间只启用一个版本。
 
-这是建议的存放位置，方便以后更新。MINT 允许自选本地目录。**只复制文件不会启用模组**，还需要完成下一步。
+## 驯化与换宠
 
-### 3. 用 MINT 安装
+在装备终端装上主动特长「操虫大师」。进入任务，等技能可用后靠近并对准异虫，出现提示时长按交互键（键盘默认 **E**）。
 
-1. 关闭游戏，打开 MINT。在 **DRG Pak** 中选择游戏自带的 `.\FSD\Content\Paks\FSD-WindowsNoEditor.pak`。不要用下载的文件覆盖它。
-2. 如果已安装旧版，先从 MINT 的当前配置中移除旧版。将 `.\LocalMods\Heavy-Swarm\` 里的模组文件拖入 MINT，勾选后点击 **Install Mods**。
-3. 安装完成后启动游戏。保留本地模组文件，不要再往 `.\FSD\Content\Paks\` 里手动复制一份。
+驯化成功后，史蒂夫会跟随你并攻击敌人。**每名玩家同时保留一只宠物。** 冷却结束后，对新目标重复以上操作，驯化成功时旧宠物会被移除。
 
-### 联机说明（v0.6.4 实测）
+| 可驯化目标 | 英文名称 | 战斗方式 |
+| --- | --- | --- |
+| 普通禁卫 | Glyphid Praetorian | 近战撕咬、喷毒 |
+| 寒霜禁卫 | Glyphid Frost Praetorian | 寒霜吐息，减速并积累冰冻 |
+| 辐射禁卫 | Glyphid Radioactive Praetorian | 对周围敌人造成辐射伤害 |
+| 暴君 | Glyphid Oppressor | 近战、震地和连续震荡 |
+| 普通大自爆 | Glyphid Bulk Detonator | 近距离范围爆炸，攻击后等待 3 秒 |
+| 黄金大自爆 | Glyphid Crassus Detonator | 近距离范围爆炸 |
+| 吐丝异虫 | Glyphid Web Spitter | 远程发射蛛网 |
+| 吐酸异虫 | Glyphid Acid Spitter | 远程喷射酸液 |
+| 速射异虫 | Glyphid Menace | 连续发射投射物 |
+| 脓毒异虫（番茄） | Glyphid Septic Spreader | 抛射毒液，留下持续伤害敌虫的毒池 |
 
-- **主机**：只要主机安装了模组，无论客机是否安装，主机都能驯化本模组新增的异虫。
-- **未安装模组的客机**：可以加入房间，也能看到主机驯化的异虫战斗，但无法与这些异虫交互。
-- **已安装模组的客机**：可以与主机驯化的异虫交互。
+重型异虫通过信息素吸引附近敌人，远程异虫没有额外的仇恨加成。暴君的攻击可能击飞队友，大自爆死亡时建议保持距离。幽灵大自爆暂不支持驯化。
 
-## 如何驯化
+## 更新记录
 
-在装备终端装上主动特长「操虫大师」。进入任务，等技能可用后，靠近目标并对准它，出现提示后长按交互键（键盘默认 E）。已改键的玩家按游戏提示操作。
-
-| 可驯化目标 | 战斗效果 |
+| 版本 | 主要变化 |
 | --- | --- |
-| 普通禁卫 | 近战撕咬、喷毒 |
-| 寒霜禁卫 | 寒霜吐息，使敌人减速、积累冰冻 |
-| 辐射禁卫 | 对周围敌人造成范围辐射伤害 |
-| 暴君 | 近战、震地和连续震荡 |
-| 普通大自爆 | 在近距离发动范围爆炸，攻击后等待 3 秒 |
+| **v0.6.10 LobberDOT** | 修复宠物毒池无法持续伤害战士异虫的问题。实测毒池能伤害敌虫，未伤害队友。该结果仅针对地面毒池。 |
+| v0.6.9 | 修复脓毒异虫驯化后材质发白的问题，单独处理宠物毒池的玩家碰撞。 |
+| v0.6.8 | 新增脓毒异虫，支持两种抛射弹道。 |
+| v0.6.7 | 新增黄金大自爆和速射异虫，移除远程宠物额外的仇恨加成。 |
+| v0.6.6 Swap | 修复旧宠物存活时换宠引发的崩溃，调整吐丝和吐酸的远程攻击判定。 |
+| v0.6.5 | 新增吐丝异虫和吐酸异虫，加入冷却结束后换宠的功能。 |
+| v0.6.4 | 新增普通大自爆，已有普通、寒霜、辐射三种禁卫和暴君。 |
 
-前三种禁卫和暴君已在 v0.6.3 实测。普通大自爆为本版新增，未包含黄金和幽灵变种。建议先单人测试，死亡时保持距离。友伤、死亡爆炸伤害、击退与集束弹的抑制效果仍待确认，死亡挖坑保留。
+## 联机说明
+
+**v0.6.10 尚未完成联机验证。** 建议全队安装相同版本。以下为 v0.6.4 的实测结果，适用于当时支持的目标。
+
+- 主机安装模组后，无论客机是否安装，主机都能驯化新增异虫。
+- 未安装模组的客机可以加入房间，也能看到主机驯化的异虫战斗，但无法与它们交互。
+- 已安装模组的客机可以与主机驯化的异虫交互。
+
+## 文件与维护
+
+- `releases/` 保存各版本的安装包，校验值见 [SHA256SUMS](SHA256SUMS)。
+- `assets/`、`recover.py` 和根目录的 `.bundle` 对应 v0.6.4 历史版本。恢复脚本仅支持旧版，安装 v0.6.10 无需运行它。
 
 [安装参考 · MINT](https://drg-modding.github.io/docs/tools/mint.html) · [原版操虫大师](https://deeprockgalactic.wiki.gg/wiki/Beast_Master)
-
-## 维护
-
-
-assets 为从本版恢复的 UE4.27 已烘焙资源，保留成对的 uasset 和 uexp。没有原始编辑器工程或旧版生成脚本。运行 python recover.py 可从原始成品恢复缺失资源，遇到已修改文件会停止。使用 UAssetAPI 1.1.0 编辑，修改后用 repak 打包到新文件。
-
-    repak pack --version V11 --compression Zlib assets BeastMaster_next_P.pak
-
-BP_BeastMaster 和 BP_PetComponent 负责驯化分支。STE_BM_TankGuard 负责 +11 吸引力，BP_BM_TankPositions 配置 6 个站位。BT_BM_Bulk 在通过距离和视线判定后发送 Explode 消息并等待 3 秒。
-
-## 下一轮测试
-
-检查大自爆跟随、重复攻击、敌方伤害和玩家友伤。驯化分支尝试归零集束弹数量、击退和死亡伤害，保留地形破坏。验证死亡行为，再回归测试其他四类单位。
